@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="EncryptedClient/EncryptedClient.vcxproj" Id="181aa7b9-a015-4b9e-b890-75043fc3efea" />
+</Solution>
